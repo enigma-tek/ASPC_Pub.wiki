@@ -1,8 +1,7 @@
-## Welcome to the ASPC Wiki!
+ASPC (or **Azure Service Principal Checker**) is a set of tools used to check your Azure App Registrations (Service Principals) to check if the keys are expiring and to let you know.
 
 ### After reading the Welcome page, we suggest you review the Before you begin page, well.., Before you begin!! [Before You Begin](https://github.com/enigma-tek/ASPC_Pub/wiki/ASPC---Before-you-begin)
 
-ASPC (or **Azure Service Principal Checker**) is a set of tools used to check your Azure App Registrations (Service Principals) to check if the keys are expiring and to let you know.
 ### What it does:
 * Will email a report every day to an address (IT department, DevOps, etc) with - any keys expiring within the time frame that you set to check for (default 30 days)
 * Email anyone else who may need to know (if the key was shared). This is done with the Alert Definitions
