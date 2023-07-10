@@ -4,8 +4,8 @@ ASPC (or **Azure Service Principal Checker**) is a set of tools used to check yo
 
 ### What it does:
 * Will email a report every day (or on your defined schedule) to an address (IT department, DevOps, etc) with any Certificates or Keys expiring within the time frame that you set to check for (default 30 days). Also shows (or you can disable) already expired Certs/Keys.
-* Email anyone else who may need to know (if the key was shared). -Done in the Alert Definitions.
-* Add notes for internal staff or external parties. What the Cert/Key is for, where it needs to go, etc. -Done in the Alert Definitions.
+* Email anyone else who may need to know (if the key was shared).
+* Add notes for internal staff or external parties. What the Cert/Key is for, where it needs to go, etc.
 
 ### There are four "Pieces" of software that are in the tool set:
 1. The installer/uninstaller - Will add the appropriate directories, download the main "engine", config tool and updater, create shortcuts and base config files
