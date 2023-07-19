@@ -23,4 +23,4 @@
 4. At this point you are ready to go and you can have the default report sent to.
 5. Now that you have the report emailing you, start adding in Alert Definitions to further along your documentation and alerting
 
-Now that you have read the before you begin overview, please note that the whole process to get up and running (if you have all the right priveleges and a certificate) will take about an hour from start to finish. You can head to the Start Here page whenever your ready. Let us know if you run into any issues. Our email address is on the about page.
+Now that you have read the before you begin overview, please note that the whole process to get up and running (if you have all the right priveleges and a certificate) will take about an hour from start to finish. You can head to the [Start Here](https://github.com/enigma-tek/ASPC_Pub/wiki/Start-Here-%E2%80%90-Pre%E2%80%90Requisites) page whenever your ready. Let us know if you run into any issues. Our email address is on the about page.
