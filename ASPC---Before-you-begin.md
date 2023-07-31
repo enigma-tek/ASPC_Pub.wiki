@@ -10,7 +10,7 @@
 > The ability to give that service principal the correct permissions.
 4. You will need to be an Administrator on the machine that you are installing the software on and running the Config utility
 
-## Install Steps
+## Get up and running - Overview
 1. Run the installer on the computer you are running ASPC on. (AS administrator)
 > This will setup the folder/files/shortcuts and download the other utilities
 2. Once complete, open the Configurator tool using one of the shortcuts on your desktop
