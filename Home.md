@@ -11,3 +11,5 @@ ASPC (or **Azure Service Principal Checker**) is a set of tools used to check yo
 1. The installer/uninstaller - Will add the appropriate directories, download the main "engine", config tool and updater, create shortcuts and base config files
 2. The Config Tool - Used to configure the Alert Definitions, Setup or change the Scheduled Task to run the Engine, Setup secure credentials for the engine to use and change the settings the Engine uses
 3. The ASPC engine - Looks at your App Registrations, grabs information on the Certs/Keys expiring (NOT THE KEYS THEMSELVES!) and compares that information with your Alert Definitions. It then generates a report based on the information gathered and sends out email(s)
+
+Any questions, comments or requests - Please email them to enigma-tek@outlook.com
