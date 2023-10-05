@@ -13,3 +13,6 @@ ASPC (or **Azure Service Principal Checker**) is a set of tools used to check yo
 3. The ASPC engine - Looks at your App Registrations, grabs information on the Certs/Keys expiring (NOT THE KEYS THEMSELVES!) and compares that information with your Alert Definitions. It then generates a report based on the information gathered and sends out email(s)
 
 Any questions, comments or requests - Please email them to enigma-tek@outlook.com
+
+The report email looks like this (minus the obfuscation :) )
+![image](https://github.com/enigma-tek/ASPC_Pub/assets/127350436/240eafbb-7638-4f21-90c4-dbfe073ce656)
