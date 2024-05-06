@@ -4,7 +4,7 @@
 
 ## Pre-requisites
 1. You will need a certificate (this is used for the SP that connects to Azure)
-> The certificate does not need to be from a Cert Authority (Eg. GoDaddy). It can be a self signed certificate BUT you will need -
+> The certificate does not need to be from a Cert Authority (Eg. GoDaddy). It can be a self signed certificate BUT you will need
 > both the .cer version AND the .pfx version with its password
 2. You will need to be able to create or have created a service principal in Azure (Azure AD / App Registrations)
 > The ability to give that service principal the correct permissions.
